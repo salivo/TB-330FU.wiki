@@ -1,4 +1,5 @@
 # Welcome to the TB-330FU wiki!
+This is description of my actions how I got more useful and comfortable experience with my tablet 
 ### My Stock parameters
 - Lenovo ZUI 16.0.070
 - Android 14

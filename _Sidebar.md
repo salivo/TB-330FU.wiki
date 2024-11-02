@@ -5,3 +5,4 @@
 ### [[Unlock bootloader|Unlock-bootloader]]
 ### [[Fix dm verity corruption|Fix-dm‐verity-corruption]]
 ### [[Custom ROMs|Custom-ROMs]]
+### [[Rooting|Rooting]]

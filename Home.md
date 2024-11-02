@@ -8,6 +8,8 @@ This is description of my actions how I got more useful and comfortable experien
 ## Useful software
  - [mtkclient](https://github.com/bkerler/mtkclient)
  - [lkpathcer](https://github.com/R0rt1z2/lkpatcher)
+ - [magiskgapps](https://magiskgapps.com/)
+ - [mindthegapps](https://mindthegapps.com/)
 # DISCLAIMER
 Be careful what you do, if you don't know what this command will do, I advise you not to execute it. This is not a tutorial, just my experience, so again, be careful
 ### CREATE DUMP FROM YOUR DEVICE!

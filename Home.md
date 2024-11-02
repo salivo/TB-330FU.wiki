@@ -12,3 +12,5 @@ Be careful what you do, if you don't know what this command will do, I advise yo
 ### CREATE DUMP FROM YOUR DEVICE!
  - If you want to do something from this you must create dump first.
  - To do that you must follow [[Dump|Dump-All]]
+### CREATE DATA BACKUP!
+ - Some of the instructions wipe all user data, so you can lost your data 

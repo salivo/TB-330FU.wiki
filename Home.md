@@ -1,4 +1,4 @@
-#Welcome to the TB-330FU wiki!
+# Welcome to the TB-330FU wiki!
 ### Stock paramters
 - Lenovo ZUI 16.0.070
 - Android 14

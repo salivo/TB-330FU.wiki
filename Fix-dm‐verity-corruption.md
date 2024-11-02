@@ -1,5 +1,9 @@
 ## Preface
 Solution I found here [XDA forum](https://xdaforums.com/t/lenovo-tab-m11-tb-330xu-dm-verity-corruption.4666236/#post-89652789). But the solution don't remove the delay :(
+
+> Note, the lk is updated on any firmware update, so best case, you have to repeat it after every update, but it is also possible that the dm-verify patch wont work on a future version, so if you're on the stock rom, think twice before just hitting "update"...\
+
+
 ## Fix that button press is needed to boot 
  - Install [lkpathcer](https://github.com/R0rt1z2/lkpatcher).
  - Then get `lk_a.bin` and `lk_b.bin` from [Dump](#dump-all).

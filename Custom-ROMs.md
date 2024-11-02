@@ -2,7 +2,7 @@
  - Sorry not yet
  - It doesn't have any opensource code, so no one without reverse engineering can't create custom ROM.
 # GSI
-I used [Linaage OS GSI](https://xdaforums.com/t/gsi-14-lineageos-21-trebledroid-based.4654132/) 
+I used [Lineage OS GSI](https://xdaforums.com/t/gsi-14-lineageos-21-trebledroid-based.4654132/) 
 but you can use any from this [list](https://github.com/phhusson/treble_experimentations/wiki/Generic-System-Image-%28GSI%29-list)
 
 ### What works:

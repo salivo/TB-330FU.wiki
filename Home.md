@@ -14,3 +14,5 @@ Be careful what you do, if you don't know what this command will do, I advise yo
  - To do that you must follow [[Dump|Dump-All]]
 ### CREATE DATA BACKUP!
  - Some of the instructions wipe all user data, so you can lost your data 
+# Why I flash my original system to GSI
+Because original system can't connect to eduroam no more, nothing help, rooting, wiping, only when I flashed GSI, it started to work. 

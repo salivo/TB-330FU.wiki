@@ -1,4 +1,4 @@
-# Unlocking bootloader with UI
+# With UI
  - Enable Devoleper options (click on `About tabled -> Software verion` many times).
  - Unlock OEM `General Settings -> Devoleper options -> OEM unlocking`.
  - Power off the tablet

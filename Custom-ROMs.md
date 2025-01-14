@@ -8,7 +8,7 @@ but you can use any from this [list](https://github.com/phhusson/treble_experime
 ### What works:
  - Pen works perfect as on original OS, support pressure, tilt.
 ### What not works:
- - Fast charging (but I think it can be fixed if I fix it I will post tutorial there)
+ - Fast charging (but I think it can be fixed if I fix it I will post tutorial here)
 ## Installation:
  - enable Developer options (click on `About tabled -> Software version` many times).
  - Unlock USB debugging `General Settings -> Developer options -> USB debugging`.

@@ -38,8 +38,12 @@ fastboot reboot
 - Done your gsi is must boot and go and enjoy it.
 ## Posible issues with GSI
  I don't know why but fastboot can't found system_a so if `current-slot:a` it would not flash
+ > To read current slot use this command
+```console
+fastboot getvar all 
+```
  - solution is flash not to `system` but to `system_b`
- - and set slot to b
+ > To set current slot to b, do this
 ```console
 fastboot --set-active=other
 ``` 

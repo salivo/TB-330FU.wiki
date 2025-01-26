@@ -45,5 +45,5 @@ fastboot getvar all
  - solution is flash not to `system` but to `system_b`
  > To set current slot to b, do this
 ```console
-fastboot --set-active=other
+fastboot --set-active=b
 ``` 

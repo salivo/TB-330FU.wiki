@@ -2,7 +2,7 @@
  - Sorry not yet
  - It doesn't have any opensource code, so no one without reverse engineering can't create custom ROM.
 # GSI
-I used [Lineage OS GSI](https://xdaforums.com/t/gsi-14-lineageos-21-trebledroid-based.4654132/) 
+There is [list](https://github.com/salivo/TB-330FU/wiki/GSI-Roms-I've-tried) of GSIs that I have tried,
 but you can use any from this [list](https://github.com/phhusson/treble_experimentations/wiki/Generic-System-Image-%28GSI%29-list)
 
 ### What works:

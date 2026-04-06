@@ -36,14 +36,14 @@ fastboot -w
 fastboot reboot
 ```
 - Done your gsi is must boot and go and enjoy it.
-## Posible issues with GSI
- I don't know why but fastboot can't found system_a so if `current-slot:a` it would not flash
- > To read current slot use this command
+## Possible issues with GSI
+I don't know why but fastboot can't find system_a so if `current-slot:a` it would not flash
+> To read current slot use this command
 ```console
 fastboot getvar all 
 ```
- - solution is flash not to `system` but to `system_b`
- > To set current slot to b, do this
+- solution is flash not to `system` but to `system_b` (solution found by AbidingOhmsLaw, see issue [#5](https://github.com/salivo/TB-330FU/issues/5)
+> To set current slot to b, do this
 ```console
 fastboot --set-active=b
-``` 
+```

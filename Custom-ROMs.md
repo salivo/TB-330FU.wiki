@@ -42,8 +42,16 @@ I don't know why but fastboot can't find system_a so if `current-slot:a` it woul
 ```console
 fastboot getvar all 
 ```
-- solution is flash not to `system` but to `system_b` (solution found by AbidingOhmsLaw, see issue [#5](https://github.com/salivo/TB-330FU/issues/5)
+- solution is flash not to `system` but to `system_b`
 > To set current slot to b, do this
 ```console
 fastboot --set-active=b
+```
+- alternatively, you don't need to change the active slot at all (solution by AbidingOhmsLaw, see issue [#5](https://github.com/salivo/TB-330FU/issues/5)). Reboot into fastbootd mode instead:
+```console
+fastboot reboot fastboot
+```
+then flash normally:
+```console
+fastboot flash system <custom_rom>.img
 ```
